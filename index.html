@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ტექსტის ფერის შეცვლა -->
+    <div class="header-card">
+      <div class="head">
+        <h1 id="headline">Colored Text</h1>
+      </div>
+      <div class="btn-box">
+        <button class="btn-red btn">Red</button>
+        <button class="btn-blue btn">Blue</button>
+        <button class="btn-green btn">Green</button>
+      </div>
+    </div>
+
+    <!-- პროფილის დამალვა -->
+    <div class="profile">
+      <button class="profile-btn" id="toggleBtn">Open</button>
+
+      <div class="profile-card hidden">
+        <img src="img/cat.jpg" alt="" width="100px" />
+        <p>Name:Mariami</p>
+        <p>Age:21</p>
+        <p>Hobby:Music</p>
+      </div>
+    </div>
+
+    <!-- textarea -->
+    <div class="symbols-count">
+      <h3>სიმბოლოების დათვლა</h3>
+      <textarea id="text-area" placeholder="input here"></textarea>
+      <div id="counter">სიმბოლოების რაოდენობა: 0</div>
+    </div>
+
+    <!-- photos -->
+
+    <div class="photos">
+      <img src="img/photo1.jpg" alt="main-photo" width="400" id="mainImage" />
+      <div class="photo-change">
+        <button id="btn1">
+          <img src="img/photo1.jpg" alt="click" width="100" class="change" />
+        </button>
+        <button id="btn2">
+          <img src="img/photo2.jpg" alt="click" width="100" class="change" />
+        </button>
+        <button id="btn3">
+          <img src="img/photo3.jpg" alt="click" width="100" class="change" />
+        </button>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
